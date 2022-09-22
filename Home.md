@@ -7,7 +7,7 @@ npm install large-screen-for-vue -s
 yarn add large-screen-for-vue
 ```
 
-### 使用
+## 使用
 main.js
 ```
 import scaleContainer from 'large-screen-for-vue'
@@ -21,7 +21,7 @@ App.vue
 </scale-container>
 ```
 
-### 注意事项
+## 注意事项
 组件使用不要使用小驼峰写法
 ```html
 <scaleContainer/> x
